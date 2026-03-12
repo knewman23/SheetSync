@@ -1,0 +1,11 @@
+﻿SKU,Description,Category,On Hand,Reorder Point,Unit Price,Total Value
+WA-001,Widget A - Standard,Widgets,340,100,30,10200
+WA-002,Widget A - Premium,Widgets,125,50,45,5625
+WB-001,Widget B - Standard,Widgets,210,75,40,8400
+WB-002,Widget B - Deluxe,Widgets,80,30,55,4400
+GX-001,Gadget X - Base,Gadgets,450,150,50,22500
+GX-002,Gadget X - Pro,Gadgets,175,60,75,13125
+GX-003,Gadget X - Enterprise,Gadgets,45,20,120,5400
+ACC-01,Carrying Case,Accessories,600,200,15,9000
+ACC-02,Replacement Battery,Accessories,1200,500,8,9600
+ACC-03,Screen Protector,Accessories,800,300,5,4000
